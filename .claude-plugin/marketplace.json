@@ -1,0 +1,13 @@
+{
+  "name": "Big Sister AI Plugins",
+  "description": "Sales performance plugins powered by the Big Sister MentorBook methodology. Revenue governance for sales managers.",
+  "homepage": "https://big-sister.ai",
+  "plugins": [
+    {
+      "name": "big-sister-manager",
+      "path": "./big-sister-manager",
+      "description": "Manager's Coach Playbook — team scorecard, call review, and pipeline audit using the BS MentorBook methodology.",
+      "version": "0.1.0"
+    }
+  ]
+}

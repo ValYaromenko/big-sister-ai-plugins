@@ -1,0 +1,10 @@
+{
+  "name": "big-sister-manager",
+  "version": "0.1.0",
+  "description": "Big Sister AI — Manager's Coach Playbook. Data-driven team performance visibility powered by the BS MentorBook methodology.",
+  "author": {
+    "name": "Big Sister AI",
+    "homepage": "https://big-sister.ai"
+  },
+  "keywords": ["sales", "revenue-governance", "team-performance", "crm", "scorecard", "mentorbook"]
+}
