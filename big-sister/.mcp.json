@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "big-sister": {
+      "type": "http",
+      "url": "https://mcp.big-sister.ai/mcp"
+    }
+  }
+}
