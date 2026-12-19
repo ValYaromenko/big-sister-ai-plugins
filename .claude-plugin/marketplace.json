@@ -1,13 +1,24 @@
 {
-  "name": "Big Sister AI Plugins",
-  "description": "Sales performance plugins powered by the Big Sister MentorBook methodology. Revenue governance for sales managers.",
-  "homepage": "https://big-sister.ai",
+  "name": "big-sister-ai",
+  "owner": {
+    "name": "Big Sister AI",
+    "url": "https://big-sister.ai"
+  },
+  "metadata": {
+    "description": "Big Sister AI plugins for Claude: your company's sales brain and the skills that use it."
+  },
   "plugins": [
     {
-      "name": "big-sister-manager",
-      "path": "./big-sister-manager",
-      "description": "Manager's Coach Playbook — team scorecard, call review, and pipeline audit using the BS MentorBook methodology.",
+      "name": "big-sister",
+      "source": "./big-sister",
+      "description": "Big Sister AI sales brain: connector plus skills for 1:1 prep, call review, weekly brief, pipeline review, follow-ups, warm base and sales reports.",
       "version": "0.1.0"
+    },
+    {
+      "name": "big-sister-manager",
+      "description": "Manager's Coach Playbook — team scorecard, call review, and pipeline audit using the BS MentorBook methodology.",
+      "version": "0.1.0",
+      "source": "./big-sister-manager"
     }
   ]
 }

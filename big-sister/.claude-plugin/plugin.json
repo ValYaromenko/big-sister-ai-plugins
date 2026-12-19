@@ -1,0 +1,22 @@
+{
+  "name": "big-sister",
+  "version": "0.1.0",
+  "description": "Big Sister AI, your company's sales brain in Claude: every scored call, your method, CRM and team trends, plus ready skills for 1:1 prep, call review, weekly briefs, pipeline review, follow-ups and sales reports.",
+  "author": {
+    "name": "Big Sister AI",
+    "url": "https://big-sister.ai"
+  },
+  "homepage": "https://big-sister.ai",
+  "repository": "https://github.com/valyaromenko/big-sister-ai-plugins",
+  "license": "MIT",
+  "keywords": [
+    "sales",
+    "sales-calls",
+    "crm",
+    "pipeline",
+    "one-on-one",
+    "sales-method",
+    "big-sister"
+  ],
+  "privacyPolicyUrl": "https://big-sister.ai/privacy-policy"
+}
